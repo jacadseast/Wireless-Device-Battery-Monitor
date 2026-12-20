@@ -202,6 +202,7 @@ void PollLogitechCenturion(PollContext& ctx);  // G PRO X 2 / G522 / ASTRO A20 X
 void PollLogitechG321(PollContext& ctx);       // G321 LIGHTSPEED (046D:0B39), FF00:0212 relay
 void PollSonyPulse3d(PollContext& ctx);        // PULSE 3D (054C:0D5E), Gold / Platinum wireless (12BA:0035 / 0050), listen-only
 void PollRazerKrakenV3Pro(PollContext& ctx);   // Kraken V3 Pro (1532:052C) over the dongle's serial port
+void PollSennheiserGsp370(PollContext& ctx);   // Sennheiser GSP 370 (1395:009A) over the dongle's serial port
 void PollHub5565Headsets(PollContext& ctx);    // MCHOSE X9 / V9 Turbo+, ATK N9 V2, VXE V1, Havit H2039BG (55 65 on FF90), before Kysona
 void PollHecateG5(PollContext& ctx);           // HECATE G5 Max (35BB:A00B receiver / A211 cable)
 void PollMojhon(PollContext& ctx);             // MOJHON gamepads (E2B7:122C), before the XInput fallback
