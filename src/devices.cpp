@@ -183,6 +183,7 @@ std::vector<DeviceStatus> PollAllDevices() {
     PollPressPlayIcarus(ctx);
     PollMl903Nearlink(ctx);
     PollHidBatteryClass(ctx);
+    PollSennheiserGsp370(ctx);  // GSP 370 (1395:009A) over USB COM port, before HeadsetControl
     PollHeadsetControl(ctx);
     PollJblSpeaker(ctx);  // before the Bluetooth fallback, which skips devices already listed by name
     PollBluetooth(ctx);   // before the generic HID check: Windows' own level wins for the same device
